@@ -22,8 +22,5 @@
   "devDependencies": {
     "@tailwindcss/cli": "^4.3.0",
     "tailwindcss": "^4.3.0"
-  },
-  "dependencies": {
-    "@datadog/browser-rum": "^7.20.0"
   }
 }
